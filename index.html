@@ -1,0 +1,221 @@
+<!DOCTYPE html><html lang="ja"><head>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社FandSKY</title>
+<meta name="description" content="株式会社FandSKY｜美容サロン経営及びフランチャイズチェーン展開、美容用品の企画・製造・販売。">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社FandSKY">
+<meta property="og:title" content="株式会社FandSKY">
+<meta property="og:description" content="美容サロン経営及びフランチャイズチェーン展開、美容用品の企画・製造・販売。">
+<meta property="og:url" content="https://fandsky.co.jp/">
+<meta property="og:image" content="https://fandsky.co.jp/ogp.png">
+<meta property="og:locale" content="ja_JP">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="株式会社FandSKY">
+<meta name="twitter:description" content="美容サロン経営及びフランチャイズチェーン展開、美容用品の企画・製造・販売。">
+<meta name="twitter:image" content="https://fandsky.co.jp/ogp.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&amp;family=Noto+Serif+JP:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f0e8;
+    --ink: #181818;
+    --ink-soft: #3d3d3f;
+    --ink-muted: #8a8880;
+    --line: #d6d0c2;
+    --sky: oklch(58% 0.07 235);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; overflow: hidden; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Serif JP", serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "palt";
+  }
+
+  .stage {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    min-height: 640px;
+    padding: 56px 64px;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    gap: 80px;
+    background:
+      radial-gradient(ellipse 70% 45% at 85% 15%, oklch(86% 0.04 230 / 0.5), transparent 65%),
+      linear-gradient(180deg, #ebe5d8 0%, #f4f0e8 60%);
+    overflow: hidden;
+  }
+
+  /* LEFT: brand */
+  .brand-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .brand {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 300;
+    font-size: clamp(72px, 10vw, 160px);
+    line-height: 0.9;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+  .brand .amp {
+    font-style: italic;
+    color: var(--sky);
+  }
+  .brand .sky {
+    display: block;
+    margin-left: 0.04em;
+  }
+  .brand-ja {
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    letter-spacing: 0.3em;
+    color: var(--ink-soft);
+    margin-top: 32px;
+    font-weight: 400;
+  }
+
+  /* RIGHT: info */
+  .info-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 620px;
+  }
+  .info-list {
+    border-top: 1px solid var(--ink);
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 28px;
+    padding: 18px 2px;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .lbl {
+    font-size: 12px;
+    color: var(--ink-muted);
+    letter-spacing: 0.18em;
+    font-weight: 400;
+  }
+  .val {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--ink);
+    font-weight: 400;
+  }
+  .val .addr2 { display: block; }
+  .val ol {
+    list-style: none;
+    counter-reset: p;
+  }
+  .val ol li {
+    counter-increment: p;
+    padding-left: 22px;
+    position: relative;
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+  .val ol li + li { margin-top: 4px; }
+  .val ol li::before {
+    content: counter(p) ".";
+    position: absolute;
+    left: 0;
+    color: var(--sky);
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 980px) {
+    html, body { overflow: auto; }
+    .stage {
+      height: auto;
+      min-height: 100vh;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      padding: 48px 28px;
+    }
+    .brand-col { align-items: center; text-align: center; }
+    .brand { font-size: clamp(64px, 16vw, 112px); text-align: center; }
+    .row { grid-template-columns: 110px 1fr; gap: 18px; }
+  }
+
+  /* fade in */
+  .fade { opacity: 0; transform: translateY(8px); animation: up 1s ease forwards; }
+  .fade.d1 { animation-delay: .15s; }
+  .fade.d2 { animation-delay: .3s; }
+  @keyframes up { to { opacity: 1; transform: translateY(0); } }
+</style>
+</head>
+<body data-cc-id="cc-1" style="cursor: crosshair;">
+
+<main class="stage" data-screen-label="01 FandSKY Profile" data-cc-id="cc-3">
+
+  <div class="brand-col fade">
+    <h1 class="brand" data-cc-id="cc-2" style="color: rgb(175, 44, 44);"><div style="color: rgb(0, 0, 0);" data-cc-id="cc-5"><span style="color: rgb(0, 0, 0); font-family: &quot;Cormorant Garamond&quot;, serif; font-size: clamp(72px, 10vw, 160px); font-weight: 300; letter-spacing: -0.025em; background-color: initial; float: none; display: inline !important;" data-cc-id="cc-6">Fand</span><span style="color: rgb(0, 89, 172); font-family: &quot;Cormorant Garamond&quot;, serif; font-size: clamp(72px, 10vw, 160px); font-weight: 300; letter-spacing: -0.025em; background-color: initial;" data-cc-id="cc-4">SKY</span></div></h1>
+  </div>
+
+  <div class="info-col fade d2">
+    <div class="info-list">
+
+      <div class="row">
+        <div class="lbl">商号</div>
+        <div class="val">株式会社FandSKY</div>
+      </div>
+
+      <div class="row">
+        <div class="lbl">本店所在地</div>
+        <div class="val">
+          東京都港区白金六丁目16番24号
+          <span class="addr2">バルビゾン100 1F</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="lbl">設立</div>
+        <div class="val">令和5年1月18日</div>
+      </div>
+
+      <div class="row">
+        <div class="lbl">代表取締役</div>
+        <div class="val">佐渡章悟</div>
+      </div>
+
+      <div class="row">
+        <div class="lbl">事業内容</div>
+        <div class="val">
+          <ol>
+            <li>美容サロン等の経営及びフランチャイズチェーン加盟店の募集及び指導</li>
+            <li>美容用品等の企画、製造、販売及び輸出入</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="lbl">資本金</div>
+        <div class="val">900万円</div>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+
+
+</body></html>
